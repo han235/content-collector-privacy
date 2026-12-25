@@ -15,17 +15,17 @@
 <p>It reads a page only when you click its icon or press its shortcut on that page. It then handles:</p>
 <ul>
 <li><strong>Page content:</strong> title, address, author, date, main text and image links. On YouTube, the title, channel, description and transcript shown on the page.</li>
-<li><strong>Recent activity:</strong> the time, page address and result of your latest 20 collections.</li>
-<li><strong>A list of collected items:</strong> kept so the same page is not saved twice.</li>
+<li><strong>Recent activity:</strong> the time, page address, file name (which includes the page title) and result of your latest 20 collections.</li>
+<li><strong>A list of collected items:</strong> each item's address, title, date, file location and summary status, kept so the same page is not saved twice.</li>
 <li><strong>Your settings,</strong> including your Gemini API key if you enter one.</li>
 </ul>
 
 <h2>Where it is kept</h2>
-<p>Documents and images are saved to your Downloads folder or a folder you choose. Settings, recent activity and the list of collected items are kept in the browser's storage on your device. If you choose a folder, a list of collected items is also saved in that folder. A page waiting to be saved is kept temporarily in the browser so that it is not lost.</p>
+<p>Documents and images are saved to your Downloads folder or a folder you choose. Settings, recent activity and the list of collected items are kept in the browser's storage on your device. If you choose a folder, a list of collected items is also saved in that folder. A page waiting to be saved is kept in the browser until it has been saved, so that it is not lost.</p>
 
 <h2>What is sent, and to whom</h2>
 <ul>
-<li><strong>Google Gemini, only if you turn on AI Summary.</strong> The feature is off by default. When it is on and you have entered your own API key, the text of each item you collect, including its title, is sent to the Google Gemini API over an encrypted connection to create the summary. Your key is sent only to Google, to authorize requests. If you press Check key, a short sample sentence is sent instead of your content. Google handles this data under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. With unpaid use, Google may use what is sent to improve its products. Turn AI Summary off when collecting private material.</li>
+<li><strong>Google Gemini, only if you turn on AI Summary.</strong> The feature is off by default. When it is on and you have entered your own API key, the title and text of each item you collect (for a YouTube video, the title, description and transcript) are sent to the Google Gemini API over an encrypted connection to create the summary. This includes any web addresses in the text, such as links and images and sometimes the address of the page itself. Your key is sent only to Google, to authorize requests. If you press Check key, a short sample sentence is sent instead of your content. Google handles this data under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. With unpaid use, Google may use what is sent to improve its products. Turn AI Summary off when collecting private material.</li>
 <li><strong>Websites that host images, only if you turn on Save images.</strong> The extension downloads the images from the sites that host them, without sending your cookies.</li>
 </ul>
 <p>Nothing else is sent, and no data is sold or shared with anyone else.</p>
